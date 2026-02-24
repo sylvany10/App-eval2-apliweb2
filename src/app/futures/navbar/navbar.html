@@ -1,0 +1,13 @@
+<nav>
+  <a routerLink="/">Login</a>
+
+  <a *ngIf="auth.isAuthenticated()" routerLink="/staff">
+    Staff
+  </a>
+
+  <a routerLink="/register">Registro</a>
+
+  <button *ngIf="auth.isAuthenticated()" (click)="logout()">
+    Cerrar Sesión
+  </button>
+</nav>
